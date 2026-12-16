@@ -2,7 +2,7 @@
 
 Refuse a paid AI call before it runs when a spend or call cap can't be confirmed. You supply the database and the prices.
 
-**[Try it in your browser →](https://lkopietz3-byte.github.io/honesty-kits/#cost-governor-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+**[Try it in your browser →](https://honestykits.com/#cost-governor-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
 
 **Fail-closed admission and spend caps for AI endpoints, on a database you
 already run.** A small, zero-dependency TypeScript library for apps that call a
